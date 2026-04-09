@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="PooTemperaturas01.Consola/PooTemperaturas01.Consola.csproj" />
+  <Project Path="PooTemperaturas01.Entidades/PooTemperaturas01.Entidades.csproj" />
+  <Project Path="PooTemperaturas01.Servicios/PooTemperaturas01.Servicios.csproj" />
+</Solution>
